@@ -1,0 +1,96 @@
+/* ============================================================
+   darkmode.css — Dark / Light mode theme variables
+   Include AFTER style.css in every page that needs theming
+   ============================================================ */
+
+/* ── Light Mode overrides (applied when <html data-theme="light">) ── */
+[data-theme="light"] {
+    --bg-main:    #f0f2f5;
+    --bg-card:    #ffffff;
+    --bg-dark:    #e5e7eb;
+    --bg-darker:  #d1d5db;
+    --text-white: #111827;
+    --text-light: #374151;
+    --text-muted: #6b7280;
+    --text-dim:   #9ca3af;
+    --border:     #d1d5db;
+    --border-accent: rgba(229,9,20,0.3);
+    --shadow:     rgba(0,0,0,0.08);
+}
+
+[data-theme="light"] body {
+    background: var(--bg-main);
+    color: var(--text-light);
+}
+
+[data-theme="light"] .navbar {
+    background: rgba(255,255,255,0.95) !important;
+    border-bottom: 1px solid var(--border) !important;
+    box-shadow: 0 1px 12px var(--shadow);
+}
+
+[data-theme="light"] .movie-card,
+[data-theme="light"] .auth-card,
+[data-theme="light"] .write-form,
+[data-theme="light"] .review-card,
+[data-theme="light"] .t-item,
+[data-theme="light"] .notif-item,
+[data-theme="light"] .plan-card,
+[data-theme="light"] .faq-item,
+[data-theme="light"] .cw-card {
+    background: #ffffff;
+    border-color: var(--border);
+    box-shadow: 0 2px 12px var(--shadow);
+}
+
+[data-theme="light"] .form-control {
+    background: #f9fafb;
+    border-color: var(--border);
+    color: var(--text-white);
+}
+
+[data-theme="light"] .form-control:focus {
+    background: #fff;
+    border-color: var(--accent);
+}
+
+[data-theme="light"] .navbar-logo,
+[data-theme="light"] .auth-logo {
+    color: var(--accent);
+}
+
+[data-theme="light"] .hero-section {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+[data-theme="light"] input::placeholder,
+[data-theme="light"] textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* Smooth transition for all theme-sensitive elements */
+*, *::before, *::after {
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Dark mode toggle button */
+.dm-toggle {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 5px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-muted);
+    transition: border-color 0.2s, background 0.2s;
+    white-space: nowrap;
+}
+.dm-toggle:hover {
+    border-color: var(--accent);
+    color: var(--text-white);
+    background: rgba(229,9,20,0.08);
+}
+.dm-icon { font-size: 15px; }

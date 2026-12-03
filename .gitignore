@@ -1,0 +1,23 @@
+# Database configuration
+config.php
+
+# Environment files
+.env
+.env.*
+
+# Movie video files
+uploads/videos/*.mp4
+uploads/videos/*.webm
+uploads/videos/*.ogg
+uploads/videos/*.avi
+uploads/videos/*.mkv
+uploads/videos/*.mov
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
